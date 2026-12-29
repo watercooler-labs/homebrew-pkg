@@ -1,7 +1,7 @@
 class TogglCli < Formula
   desc "Command-line interface for Toggl Track"
   homepage "https://github.com/watercooler-labs/toggl-cli"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   head do
@@ -14,17 +14,17 @@ class TogglCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/watercooler-labs/toggl-cli/releases/download/v#{version}/toggl-aarch64-apple-darwin-#{version}.zip"
-      sha256 "6312fa964dbfe7ec9e2c758b9d743b5b362dd2025cb66a50b6c90f2dd7dcf7da"
+      sha256 "d7a515b74fbbb67828acbdb70bbb33efd96c2b70131bb5f80fdb1021a097742a"
     end
     on_intel do
       url "https://github.com/watercooler-labs/toggl-cli/releases/download/v#{version}/toggl-x86_64-apple-darwin-#{version}.zip"
-      sha256 "0656e0253440c49e885c0561dc80412ea0f4be560b15fa2f93ef37375f322d06"
+      sha256 "d205e2c150dec22f8c05d99ef1aa804b46ae490c03468cc28f53008055853c5a"
     end
   end
 
   on_linux do
     url "https://github.com/watercooler-labs/toggl-cli/archive/refs/tags/v#{version}.tar.gz"
-    sha256 "3ba77bff1c5b3abfb378a5dea283368845b51296a3035619a3e19aa33bd99f21"
+    sha256 "e45697776e8393e9e1f1658d35a8b61903b6ed67297a7ee36ce1a1408ff36b00"
 
     depends_on "pkgconf" => :build
     depends_on "rust" => :build
